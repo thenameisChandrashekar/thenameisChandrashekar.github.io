@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.trackyourbucks.app",
+      "sha256_cert_fingerprints": [
+        "BF:EA:1D:90:0A:E9:D0:E8:95:1B:F4:73:57:8A:F8:E4:88:28:3F:1E:5B:BD:42:CA:20:E5:63:BA:97:9D:AC:A6",
+        "1D:EC:28:E4:06:53:B5:42:C3:60:BF:CC:B7:C3:11:D6:2E:1E:F9:63:53:62:A4:2C:F5:CA:5B:6D:8B:1F:23:33"
+      ]
+    }
+  }
+]
